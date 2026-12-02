@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A worksheet to compare four options for a property: sell as-is, renovate and sell, keep and rent, or hold.">
+  <title>The Property Options Sheet | RealEstateWithZara</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    body{background:#eeeae2}
+    .sheet-wrap{max-width:940px;margin:32px auto;padding:0 18px}
+    .sheet-nav{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:18px;font-size:13px}
+    .sheet-nav a{text-decoration:underline}
+    .print-button{border:0;background:#b40101;color:#fff;padding:12px 18px;font-weight:700;cursor:pointer}
+    .worksheet{background:#fff;padding:44px 48px;box-shadow:0 12px 40px rgba(0,0,0,.08)}
+    .license-line{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border-bottom:1px solid #ddd;padding-bottom:12px;font-size:12px;font-weight:700}
+    .license-line span{display:block}
+    .license-line small{display:block;font-size:10px;font-weight:500;margin-top:4px}
+    .topline{font-size:10px;font-weight:700;letter-spacing:.18em;color:#b40101;margin-top:28px}
+    .worksheet h1{font:500 46px/1 "Playfair Display",serif;margin:8px 0 12px}
+    .intro{font-size:14px;color:#5f5b55}
+    .fields,.worksheet-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:26px 0}
+    .field{border-bottom:1px solid #aaa;padding:8px 0;font-size:12px;color:#555}
+    .field span{display:block;height:18px}
+    .worksheet-card{border:1px solid #d8d3ca;padding:18px;min-height:210px}
+    .worksheet-card h2{font:500 23px "Playfair Display",serif;margin:6px 0}
+    .worksheet-card p{font-size:11px;color:#555}
+    .write-line{border-bottom:1px solid #c9c4bc;height:25px;font-size:10px;color:#777}
+    .prompt{font-size:12px;font-weight:700;margin:24px 0 8px}
+    .note{font-size:10px;color:#777;line-height:1.5;margin-top:22px}
+    .sheet-cta{border-top:1px solid #ddd;margin-top:24px;padding-top:16px;font-size:11px;font-weight:700;color:#b40101}
+    @media(max-width:650px){.worksheet{padding:26px 20px}.worksheet-grid,.fields{grid-template-columns:1fr}.worksheet h1{font-size:36px}.sheet-nav{flex-wrap:wrap}}
+    @media print{body{background:#fff}.sheet-wrap{margin:0;padding:0;max-width:none}.sheet-nav{display:none}.worksheet{padding:10mm;box-shadow:none}.worksheet-card{break-inside:avoid}@page{size:letter;margin:8mm}}
+  </style>
+</head>
+<body>
+  <main class="sheet-wrap">
+    <nav class="sheet-nav"><a href="index.html">← Back to RealEstateWithZara</a><button class="print-button" onclick="window.print()">Print / Save as PDF</button></nav>
+    <section class="worksheet">
+      <div class="license-line" aria-label="Real estate license and brokerage disclosure">
+        <div><span>Chizara Inoma</span><small>Licensed in Ohio and Kentucky · Principal business location: Ohio</small></div>
+        <div><span>Keller Williams Seven Hills Realty</span><small>The Chabris Group</small></div>
+      </div>
+      <p class="topline">REALESTATEWITHZARA · CINCINNATI + NORTHERN KENTUCKY</p>
+      <h1>The Property Options Sheet</h1>
+      <p class="intro">One property can have more than one path. Use this page to organize the facts, compare the trade-offs and decide what deserves a closer look. You do not need every answer today.</p>
+      <div class="fields">
+        <div class="field">Property address<span></span></div><div class="field">Date / prepared for<span></span></div>
+        <div class="field">What is happening with this property?<span></span></div><div class="field">What matters most to you right now?<span></span></div>
+      </div>
+      <div class="worksheet-grid">
+        <section class="worksheet-card"><p class="topline">OPTION 01</p><h2>Sell As-Is</h2><p>Sell in its current condition. Consider likely sale price, loan payoff, selling costs and known issues.</p><div class="write-line">Possible sale price</div><div class="write-line">Estimated costs / payoff</div><div class="write-line">Questions to verify</div></section>
+        <section class="worksheet-card"><p class="topline">OPTION 02</p><h2>Renovate + Sell</h2><p>Make selected improvements before selling. Compare the likely price difference with the full cost and time involved.</p><div class="write-line">Estimated renovation cost</div><div class="write-line">Possible sale price after work</div><div class="write-line">Questions to verify</div></section>
+        <section class="worksheet-card"><p class="topline">OPTION 03</p><h2>Keep + Rent</h2><p>Explore rental income after expenses. Include vacancy, repairs, insurance, taxes, management and financing.</p><div class="write-line">Estimated monthly rent</div><div class="write-line">Estimated monthly expenses</div><div class="write-line">Questions to verify</div></section>
+        <section class="worksheet-card"><p class="topline">OPTION 04</p><h2>Hold / Invest</h2><p>Consider the cost of keeping the property and how it fits your longer-term plans. Future value is uncertain.</p><div class="write-line">Monthly carrying costs</div><div class="write-line">Repairs or work ahead</div><div class="write-line">Questions to verify</div></section>
+      </div>
+      <p class="prompt">What information do we still need before making a decision?</p><div class="write-line"></div><div class="write-line"></div>
+      <p class="prompt">What is your preferred next step?</p><div class="write-line"></div>
+      <p class="note">This worksheet is for organizing a real estate conversation. It is not an appraisal, inspection, rental analysis, tax opinion, legal opinion, lending approval or investment recommendation. Verify all figures. Actual costs and outcomes vary by property and circumstances.</p>
+      <p class="sheet-cta">DM DECISION on Instagram @realestatewithzara or call/text 513-549-6408 to get help comparing your property options.</p>
+    </section>
+  </main>
+</body>
+</html>
