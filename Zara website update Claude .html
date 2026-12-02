@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RealEstateWithZara | One House, 5 Decisions | Cincinnati + Northern Kentucky</title>
+<meta name="description" content="Run the numbers on your house: sell as-is, renovate and sell, rent, hold, or talk it through with Zara. Cincinnati and Northern Kentucky.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#FFF9F5;--surface:#FFFEFD;--ink:#1E1A1A;--muted:#4A4041;--line:#E8CFCF;--wine:#7A1E2E;--wine-d:#5C1421;--soft:#F9EDEF;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:500 16px/1.6 "DM Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;margin:0;line-height:1.1;font-weight:700}
+.wrap{max-width:1160px;margin:0 auto;padding:0 16px}
+header{padding:24px 0 8px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{font-weight:700;letter-spacing:.12em;font-size:13px}
+.pill{background:var(--soft);color:var(--wine-d);font-weight:700;font-size:12px;padding:8px 14px;border-radius:99px}
+h1{font-size:clamp(2.4rem,8vw,4.6rem);letter-spacing:-.03em;margin-top:36px;max-width:860px}
+.lead{font-size:1.15rem;color:var(--muted);max-width:660px;margin:18px 0}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 8px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:12px 20px;border-radius:99px;background:var(--wine-d);color:#fff;font:700 15px "DM Sans",sans-serif;text-decoration:none;border:2px solid var(--wine-d);cursor:pointer}
+.btn.out{background:#fff;color:var(--wine-d)}
+.btn.inv{background:#fff;color:var(--wine-d);border-color:#fff}
+.btn.inv.out{background:transparent;color:#fff}
+.btn:disabled{opacity:.6}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:22px;margin-top:20px}
+.dark{background:var(--wine-d);color:#fff;border-radius:24px;padding:22px}
+.dark h3,.dark p{color:#fff}
+.cols{display:grid;gap:20px;grid-template-columns:1fr}
+@media(min-width:900px){.cols{grid-template-columns:1fr 1.05fr;align-items:start}.two{grid-template-columns:1fr 1fr}.area{grid-template-columns:1fr 1.4fr}}
+.two,.area{display:grid;gap:16px}
+@media(max-width:899px){.two,.area{grid-template-columns:1fr}}
+h2{font-size:1.9rem}
+.sm{font-size:.9rem;color:var(--muted)}
+.checks{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin-top:16px}
+.checks label{display:flex;gap:10px;align-items:center;min-height:52px;padding:10px 14px;border:1px solid var(--line);border-radius:16px;background:var(--paper);font-weight:700;cursor:pointer}
+.checks label.on{border-color:var(--wine-d);background:var(--soft)}
+input,select,textarea{font:inherit;color:var(--ink)}
+input[type=number],input[type=text],select,textarea{width:100%;border:1px solid var(--line);border-radius:12px;padding:12px;background:#fff;min-height:48px}
+input:focus,select:focus,textarea:focus,.btn:focus-visible{outline:3px solid #F5D9DC;border-color:var(--wine)}
+input[type=checkbox],input[type=radio],input[type=range]{accent-color:var(--wine);width:100%}
+input[type=checkbox],input[type=radio]{width:20px;height:20px}
+.ctl{margin-top:22px}
+.ctl .row{display:flex;justify-content:space-between;align-items:end;gap:12px}
+.ctl .row input{width:140px;text-align:right;font-weight:700}
+.ctl label.t{font-weight:700}
+.note{background:var(--soft);color:var(--wine-d);font-weight:700;border-radius:16px;padding:14px;margin-top:22px}
+.opt{border:1px solid var(--line);border-radius:22px;padding:18px;background:var(--surface)}
+.opt.hi{background:var(--wine-d);color:#fff}
+.tag{display:inline-block;font-size:11px;font-weight:700;background:var(--soft);color:var(--wine-d);padding:5px 10px;border-radius:99px}
+.hi .tag{background:#fff}
+.big{font-size:1.9rem;font-weight:700;margin:8px 0 0}
+.ln{display:flex;justify-content:space-between;gap:10px;font-size:.92rem}
+.opt hr{border:0;border-top:1px solid var(--line);margin:12px 0}
+.hi hr{border-color:#fff}
+.bar{height:12px;border-radius:99px;background:var(--line);overflow:hidden;margin:6px 0 2px}
+.bar i{display:block;height:100%;background:var(--wine);border-radius:99px;transition:width .3s}
+.fld{display:grid;gap:14px;grid-template-columns:1fr}
+@media(min-width:640px){.fld{grid-template-columns:1fr 1fr}.fld .full{grid-column:1/-1}}
+.fld label{font-weight:700;font-size:.9rem;display:block;margin-bottom:4px}
+.radios{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.radios label{display:flex;gap:8px;align-items:center;margin:0;padding:8px 12px;border:1px solid var(--line);border-radius:12px;background:#fff}
+.consent{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;margin-top:14px;font-weight:700;font-size:.92rem}
+.msg{margin-top:12px;font-weight:700;color:var(--wine-d)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center;margin-top:16px}
+.stats div{background:var(--paper);border-radius:16px;padding:12px 4px}
+.stats small{display:block;font-size:10px;text-transform:uppercase;color:var(--muted);font-weight:700}
+footer{margin:36px 0 60px;color:var(--muted);font-size:.92rem}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="top"><div class="brand">REALESTATEWITHZARA</div><span class="pill">Cincinnati + Northern Kentucky</span></div>
+  <h1>One house. 5 decisions. Let's run the numbers.</h1>
+  <p class="lead">Change any number. The first four decisions update right away. If you are not sure yet, that is decision five. No pressure. Just a clearer conversation about what this house could do for you.</p>
+  <div class="btns">
+    <a class="btn" href="https://www.instagram.com/realestatewithzara" target="_blank" rel="noopener">DM DECISION on Instagram</a>
+    <a class="btn" href="https://www.facebook.com/RealEstateWithZara" target="_blank" rel="noopener">DM DECISION on Facebook</a>
+    <a class="btn out" href="tel:+15135496408" target="_blank" rel="noopener">Call Zara 513-549-6408</a>
+    <a class="btn out" href="sms:+15135496408" target="_blank" rel="noopener">Text Zara</a>
+  </div>
+  <p class="sm">Instagram @realestatewithzara. Facebook: Chizara Inoma / RealEstateWithZara.</p>
+</div></header>
+
+<main class="wrap">
+  <section class="card">
+    <h2>Who this is for</h2>
+    <p class="sm">Check what fits you. You can check more than one. This is for you if you inherited a home, you are downsizing, you have lived there a long time, you rent it out now, or you just want clarity.</p>
+    <div class="checks" id="who"></div>
+    <p class="sm" id="picked" role="status"></p>
+  </section>
+
+  <section class="cols" style="margin-top:20px">
+    <div class="card" style="margin:0">
+      <div style="display:flex;justify-content:space-between;align-items:start"><div><h2>Your numbers</h2><p class="sm">Sliders and number boxes stay in sync.</p></div><button class="btn out" style="min-height:44px;padding:8px 14px" id="reset" type="button">Reset example</button></div>
+      <div id="controls"></div>
+      <p class="note">No two houses are the same. These numbers are estimates and examples only, and are a starting point. They are not a promise of price, profit, return, or outcome. Send Zara your address for a review of figures for your property.</p>
+      <p class="sm" style="margin-top:16px"><b>ARV:</b> what it could sell for after repairs. <b>Equity:</b> what is left after payoff. <b>Cash flow:</b> rent left after expenses.</p>
+    </div>
+
+    <div>
+      <div class="two" id="opts"></div>
+      <div class="dark" style="margin-top:16px" id="means"></div>
+      <div class="card" id="compare"></div>
+    </div>
+  </section>
+
+  <section class="dark" style="margin-top:20px" id="option5">
+    <span class="tag">Most people start here</span>
+    <h2 style="margin-top:14px;color:#fff">Option 5: I'm not sure, Zara, we need to talk</h2>
+    <p>You do not have to pick today. If you feel stuck or overwhelmed, or you need more time, this is your option. Tell Zara what is going on and she will walk through the numbers with you, with no pressure to decide.</p>
+    <form id="lead" class="card" style="color:var(--ink);background:var(--paper)" novalidate>
+      <h3>Send Zara your numbers and get your real breakdown</h3>
+      <p class="sm">Your calculator numbers and results are sent with your contact info so Zara can review them for your property and reach out.</p>
+      <div class="fld" style="margin-top:14px">
+        <div><label for="f-name">Full name *</label><input type="text" id="f-name" name="name" autocomplete="name"></div>
+        <div><label for="f-contact">Phone or email *</label><input type="text" id="f-contact" name="contact" autocomplete="email"></div>
+        <div><label for="f-address">Property address</label><input type="text" id="f-address" name="address" placeholder="Optional but encouraged" autocomplete="street-address"></div>
+        <div><label for="f-city">City</label><select id="f-city" name="city"></select></div>
+        <div><label for="f-sit">Situation</label><select id="f-sit" name="situation"></select></div>
+        <div><label>Preferred contact</label><div class="radios" id="pref"></div></div>
+        <div class="full"><label for="f-story">What is going on?</label><textarea id="f-story" name="story" rows="3" placeholder="Share as much or as little as you want."></textarea></div>
+      </div>
+      <label class="consent"><input type="checkbox" id="f-consent"><span>Yes, Zara can contact me about my property options *</span></label>
+      <p class="sm" style="margin-top:10px">Your info is only sent to Zara at RealEstateWithZara. She will contact you about your property options. You can ask to be removed at any time.</p>
+      <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="display:none">
+      <button class="btn" id="send" type="submit" style="width:100%;margin-top:12px">Send Zara my numbers</button>
+      <p class="msg" id="formmsg" role="status"></p>
+    </form>
+    <div class="btns">
+      <a class="btn inv" href="https://www.instagram.com/realestatewithzara" target="_blank" rel="noopener">DM DECISION on Instagram</a>
+      <a class="btn inv" href="https://www.facebook.com/RealEstateWithZara" target="_blank" rel="noopener">DM DECISION on Facebook</a>
+      <a class="btn inv out" href="tel:+15135496408" target="_blank" rel="noopener">Call Zara 513-549-6408</a>
+      <a class="btn inv out" href="sms:+15135496408" target="_blank" rel="noopener">Text Zara</a>
+    </div>
+  </section>
+
+  <section class="card">
+    <p class="sm" style="font-weight:700;color:var(--wine-d)">What is happening near you?</p>
+    <div class="area" style="margin-top:10px">
+      <div><label for="area" style="font-weight:700">Choose an area</label><select id="area" style="margin-top:6px"></select>
+      <p class="sm" style="margin-top:10px">Area figures are pre-filled estimate guides by location. No live MLS data.</p></div>
+      <div id="areabox"></div>
+    </div>
+  </section>
+
+  <footer>
+    <p><b style="color:var(--ink)">A note before you decide:</b> This worksheet is for organizing a conversation. It is not an appraisal, inspection, rental analysis, tax opinion, legal opinion, lending approval, or investment recommendation. All numbers are estimates and examples only, not a promise of price, profit, return, or outcome. Verify all figures. Actual costs and outcomes vary by property and circumstances. Market conditions, repair scope, taxes, insurance, and loan terms can change the outcome.</p>
+    <p><b style="color:var(--ink)">Privacy:</b> This site collects only what you type into the form. It may use Meta (Facebook and Instagram) tools to measure visits and ads. Your calculator numbers are not shared with ad platforms. Ask Zara to remove your info at any time.</p>
+    <p>Zara is licensed in Ohio and Kentucky, Keller Williams Seven Hills Realty, The Chabris Group. Equal Housing Opportunity. RealEstateWithZara, Cincinnati + Northern Kentucky.</p>
+  </footer>
+</main>
+
+<script>
+/* ===== SETTINGS: edit these two lines later ===== */
+const CONFIG = {
+  PIXEL_ID: "1621283250039923",  // your Meta Pixel ID
+  FORM_ENDPOINT: ""  // paste your Formspree URL here, e.g. "https://formspree.io/f/abcdwxyz"
+};
+/* =============================================== */
+
+if (CONFIG.PIXEL_ID) {
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', CONFIG.PIXEL_ID); fbq('track', 'PageView');
+}
+
+const $ = id => document.getElementById(id);
+const usd = n => new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0}).format(isFinite(n)?n:0);
+const DEF = {asIs:235000,payoff:118000,sell:8,rehab:42000,arv:318000,rent:1950,exp:1340,carry:1120};
+let S = {...DEF};
+const SIT = ["Downsizing","Inherited","Vacant","Landlord Selling","Needs Work","Just Curious","Not Sure Yet"];
+const CITY = ["Cincinnati","West Chester","Liberty Township","Milford","Mason","Covington","Newport","Florence","Erlanger","Independence","Fort Thomas","Other"];
+const PREF = ["Text","Call","DM Instagram","DM Facebook"];
+const CTL = [
+ ["asIs","Current as-is value","What the home could sell for today, in its current condition.",120000,450000,1000],
+ ["payoff","Mortgage payoff","What you still owe on the home. About 50% equity is common for a home owned a long time or passed down.",0,350000,1000],
+ ["sell","Selling costs (%)","Agent plus closing plus concessions, as a share of sale price.",4,12,.5],
+ ["rehab","Rehab cost","Kitchen and baths refresh, flooring, paint, roof patch, HVAC service. Mid-range, not a full gut.",0,120000,1000],
+ ["arv","After-repair value (ARV)","What renovated homes in the same neighborhood suggest.",150000,550000,1000],
+ ["rent","Monthly rent if kept","$1,650 to $2,100 for a renovated 3-bed in many NKY and Cincinnati suburbs.",900,3200,25],
+ ["exp","Monthly expenses if rented","Mortgage $780 plus taxes $280 plus insurance $140 plus maintenance and vacancy $140.",500,3000,10],
+ ["carry","Monthly carrying cost if vacant","Mortgage plus taxes plus insurance plus utilities while it sits empty.",300,2500,10]
+];
+/* area: [zip, median, avg rent, avg rehab, rent range, rehab range, note] */
+const AREAS = {
+ "Covington":["41011",285000,1800,42000,"$1,650 to $1,950","$35,000 to $50,000","Historic homes with strong bones can shine with updated kitchens, baths, and systems."],
+ "Newport":["41071",275000,1750,43000,"$1,650 to $1,950","$35,000 to $50,000","River views, walkable streets, and character homes reward careful updates."],
+ "Florence":["41042",310000,1950,40000,"$1,800 to $2,100","$35,000 to $45,000","Neighborhoods here reward move-in ready finishes and practical updates."],
+ "Erlanger":["41018",305000,1900,39000,"$1,800 to $2,100","$35,000 to $45,000","Solid, well kept homes do well when kitchens, flooring, and baths feel fresh."],
+ "Independence":["41051",315000,1950,38000,"$1,800 to $2,100","$35,000 to $45,000","More space and quiet streets make updated homes easy for buyers to picture."],
+ "Fort Thomas":["41075",325000,2000,36000,"$1,850 to $2,100","$32,000 to $48,000","Classic homes reward updates that keep the original charm."],
+ "Bellevue":["41073",280000,1750,44000,"$1,650 to $1,950","$35,000 to $50,000","Homes near the river. Fresh finishes help a home stand out fast."],
+ "Dayton, KY":["41074",260000,1650,45000,"$1,550 to $1,850","$35,000 to $50,000","Affordable homes with great bones. The right updates can change the whole feel."],
+ "West Chester":["45069",318000,1950,42000,"$1,850 to $2,100","$35,000 to $55,000","Strong demand for move-in ready homes in this area."],
+ "Liberty Township":["45011",322000,1980,44000,"$1,900 to $2,150","$38,000 to $58,000","Newer subdivisions reward kitchens, flooring, and updated baths."],
+ "Milford":["45150",295000,1800,38000,"$1,700 to $1,950","$30,000 to $48,000","River town charm plus updated systems can stand out quickly."],
+ "Mason":["45040",335000,2100,40000,"$1,950 to $2,250","$35,000 to $52,000","Updated homes make this area a strong draw."],
+ "Over-the-Rhine":["45202",340000,2100,58000,"$1,950 to $2,300","$45,000 to $75,000","Walkability is a premium. Condition and finishes carry extra weight."],
+ "Hyde Park":["45208",385000,2250,45000,"$2,050 to $2,450","$38,000 to $58,000","Classic homes reward updates that respect the original style."]
+};
+
+/* ---------- build static pieces ---------- */
+const opt = (el, list, sel) => { el.innerHTML = list.map(v => `<option${v===sel?' selected':''}>${v}</option>`).join(''); };
+opt($('f-city'), CITY); opt($('f-sit'), SIT, "Needs Work"); opt($('area'), Object.keys(AREAS));
+$('pref').innerHTML = PREF.map((p,i) => `<label><input type="radio" name="pref" value="${p}"${i===0?' checked':''}>${p}</label>`).join('');
+$('controls').innerHTML = CTL.map(([k,l,h,mn,mx,st]) => `<div class="ctl"><div class="row"><label class="t" for="n-${k}">${l}</label><input type="number" id="n-${k}" min="${mn}" max="${mx}" step="${st}"></div><input type="range" id="r-${k}" aria-label="${l} slider" min="${mn}" max="${mx}" step="${st}"><p class="sm">${h}</p></div>`).join('');
+let picked = ["Needs Work"];
+function drawWho(){
+  $('who').innerHTML = SIT.map(s => `<label class="${picked.includes(s)?'on':''}"><input type="checkbox" value="${s}"${picked.includes(s)?' checked':''}>${s}</label>`).join('');
+  $('picked').textContent = (picked.length ? `You picked: ${picked.join(', ')}. ` : 'Pick one or more above. ') + 'No matter where you start, you deserve clear numbers and time to talk it through with people you trust.';
+}
+$('who').addEventListener('change', e => {
+  const v = e.target.value;
+  picked = picked.includes(v) ? picked.filter(x => x !== v) : [...picked, v];
+  if (picked.includes(v)) $('f-sit').value = v;
+  drawWho();
+});
+CTL.forEach(([k]) => {
+  const upd = e => { S[k] = Number(e.target.value) || 0; render(k); };
+  $('n-'+k).addEventListener('input', upd); $('r-'+k).addEventListener('input', upd);
+});
+$('reset').onclick = () => { S = {...DEF}; render(); };
+
+/* ---------- calculations ---------- */
+function calc(){
+  const asIsNet = S.asIs - S.payoff - S.asIs*S.sell/100;
+  const renoNet = S.arv - S.payoff - S.arv*S.sell/100 - S.rehab;
+  const extra = renoNet - asIsNet, roi = S.rehab ? extra/S.rehab*100 : 0;
+  const rentM = S.rent - S.exp, rentY = rentM*12, eqNow = S.arv - S.payoff;
+  const future = S.arv*Math.pow(1.03,5), holdEq = future - S.payoff;
+  return {asIsNet,renoNet,extra,roi,rentM,rentY,rentFive:rentY*5+eqNow,future,holdEq,holdGain:holdEq-eqNow,sellCost:S.asIs*S.sell/100};
+}
+let M;
+function render(skip){
+  CTL.forEach(([k]) => {
+    $('r-'+k).value = S[k];
+    if (document.activeElement !== $('n-'+k)) $('n-'+k).value = S[k];
+  });
+  M = calc();
+  $('opts').innerHTML = `
+  <article class="opt"><span class="tag">LOW EFFORT</span><h3 style="margin-top:12px">1. Sell as-is</h3><p class="big">${usd(M.asIsNet)}</p><p class="sm">net cash</p>
+   <div class="ln"><span>Sale price</span><b>${usd(S.asIs)}</b></div><div class="ln"><span>Payoff</span><b>Minus ${usd(S.payoff)}</b></div><div class="ln"><span>Selling costs</span><b>Minus ${usd(M.sellCost)}</b></div><hr><b>Close in about 30 days</b></article>
+  <article class="opt hi"><span class="tag">90 TO 120 DAYS</span><h3 style="margin-top:12px;color:#fff">2. Renovate and sell</h3><p class="big">${usd(M.renoNet)}</p><p style="margin:0">net cash</p>
+   <div class="ln"><span>Extra vs. as-is</span><b>${usd(M.extra)}</b></div><div class="ln"><span>ROI on rehab</span><b>${M.roi.toFixed(1)}%</b></div><div class="ln"><span>Rehab cost</span><b>Minus ${usd(S.rehab)}</b></div><hr>
+   <p style="margin:0;font-size:.9rem">In this estimate, the option with the most net cash also has the longest timeline and most moving parts. Actual outcomes vary.</p></article>
+  <article class="opt"><span class="tag">MEDIUM EFFORT</span><h3 style="margin-top:12px">3. Keep and rent</h3><p class="big">${usd(M.rentM)} <span class="sm">/ mo</span></p><p class="sm">cash flow. ${usd(M.rentY)} / year</p>
+   <p style="font-size:.92rem;margin:8px 0">5-year cash flow plus today's equity: <b>${usd(M.rentFive)}</b></p><hr><span class="sm">Rent ${usd(S.rent)} minus expenses ${usd(S.exp)}</span></article>
+  <article class="opt"><span class="tag">UNCERTAIN</span><h3 style="margin-top:12px">4. Hold / invest</h3><p class="big">${usd(M.holdEq)}</p><p class="sm">equity in 5 years</p>
+   <p style="font-size:.92rem;margin:8px 0">Future value at 3% / yr: <b>${usd(M.future)}</b></p><hr><span class="sm">Vacant carrying cost: ${usd(S.carry)}/mo while you wait.</span></article>`;
+  const head = M.extra>15000 ? ["In this estimate, renovation is ahead.",`In this estimate, renovate and sell is ahead by ${usd(M.extra)}. The estimated ${M.roi.toFixed(1)}% return on rehab reflects the numbers entered, not a promised outcome.`]
+    : M.extra>0 ? ["In this estimate, renovation edges ahead, barely.",`Renovate and sell is ahead by only ${usd(M.extra)}. Ask whether the timeline, risk, and hassle are worth that estimated margin.`]
+    : ["In this estimate, selling as-is is ahead.",`Renovate and sell trails as-is by ${usd(Math.abs(M.extra))}. The rehab cost and higher selling costs offset the higher estimated sale price.`];
+  const rentTxt = M.rentM>300 ? `In this estimate, renting cash flows. ${usd(M.rentM)}/mo is an estimated cushion for surprises.`
+    : M.rentM>=0 ? `In this estimate, renting is close to break-even at ${usd(M.rentM)}/mo. One vacancy or repair could erase the margin.`
+    : `In this estimate, renting does not cash flow. It would cost about ${usd(Math.abs(M.rentM))}/mo before surprises.`;
+  $('means').innerHTML = `<p class="sm" style="color:#fff;font-weight:700">What this means</p><h3>${head[0]}</h3><p>${head[1]}</p><hr style="border-color:#fff"><p><b>On renting:</b> ${rentTxt}</p><p>Holding adds about ${usd(M.holdGain)} in modeled equity over five years. This only holds if values keep rising and carrying costs stay manageable. Actual outcomes vary.</p><hr style="border-color:#fff"><p><b>If you are not sure, pick Option 5.</b> You do not have to decide alone.</p>`;
+  const bars = [["Sell as-is: net cash",M.asIsNet,"One-time, about 30 days"],["Renovate and sell: net cash",M.renoNet,"One-time, 90 to 120 days"],["Keep and rent: annual cash flow",M.rentY,"Recurring, before equity"],["Hold: equity in 5 years",M.holdEq,"Estimate, not a promise"]];
+  const mx = Math.max(...bars.map(b => Math.max(b[1],1)));
+  $('compare').innerHTML = `<h3>Compare the first 4 decisions</h3><p class="sm">Bars use different time horizons. Read the labels, not just the lengths.</p>` +
+    bars.map(b => `<div style="margin-top:14px"><div class="ln"><b>${b[0]}</b><b>${usd(b[1])}</b></div><div class="bar"><i style="width:${Math.max(2,Math.round(Math.max(b[1],0)/mx*100))}%"></i></div><span class="sm">${b[2]}</span></div>`).join('') +
+    `<p class="note">Not sure yet? That is option 5. You are not behind. Most people start there.</p>`;
+}
+function drawArea(){
+  const n = $('area').value, a = AREAS[n];
+  $('areabox').innerHTML = `<h3>${n} <span class="sm">${a[0]}</span></h3>
+   <ul style="padding-left:20px;margin:12px 0"><li>Median renovated 3-bed: ${usd(a[1])}</li><li>Typical renovated rent: ${a[4]} / mo</li><li>Common cosmetic plus systems rehab: ${a[5]}</li></ul>
+   <p class="sm">${a[6]}</p>
+   <div class="stats"><div><small>Renovated median</small><b>${usd(a[1])}</b></div><div><small>Avg rent</small><b>${usd(a[2])}/mo</b></div><div><small>Avg rehab</small><b>${usd(a[3])}</b></div></div>`;
+}
+$('area').addEventListener('change', drawArea);
+$('f-city').value = "Covington"; $('area').value = "Covington";
+
+/* ---------- lead form ---------- */
+$('lead').addEventListener('submit', async e => {
+  e.preventDefault();
+  const msg = $('formmsg'); msg.textContent = '';
+  const name = $('f-name').value.trim(), contact = $('f-contact').value.trim();
+  if (!name) { msg.textContent = 'Add your full name.'; return; }
+  if (!contact) { msg.textContent = 'Add a phone or email so Zara can reach you.'; return; }
+  if (!$('f-consent').checked) { msg.textContent = 'Check the box so Zara can contact you.'; return; }
+  if ($('lead').elements._gotcha.value) return;
+  if (!CONFIG.FORM_ENDPOINT) { msg.textContent = 'This form is not connected yet. Please call or text 513-549-6408, or DM DECISION on Instagram or Facebook.'; return; }
+  const payload = {
+    name, contact, address: $('f-address').value.trim(), city: $('f-city').value, situation: $('f-sit').value,
+    preferred_contact: document.querySelector('input[name=pref]:checked').value, story: $('f-story').value.trim(),
+    as_is_value: usd(S.asIs), payoff: usd(S.payoff), selling_costs_pct: S.sell, rehab: usd(S.rehab), arv: usd(S.arv),
+    rent: usd(S.rent), expenses: usd(S.exp), sell_as_is_net: usd(M.asIsNet), renovate_net: usd(M.renoNet), rent_cash_flow_monthly: usd(M.rentM), hold_equity_5yr: usd(M.holdEq)
+  };
+  const btn = $('send'); btn.disabled = true; btn.textContent = 'Sending...';
+  try {
+    const r = await fetch(CONFIG.FORM_ENDPOINT, {method:'POST', headers:{'Content-Type':'application/json','Accept':'application/json'}, body: JSON.stringify(payload)});
+    if (!r.ok) throw new Error();
+    msg.textContent = 'Got it. Zara will reach out. DM DECISION on Instagram or Facebook if you want faster.';
+    if (window.fbq) fbq('track', 'Lead');
+    $('lead').reset(); $('f-city').value = 'Covington';
+  } catch (err) {
+    msg.textContent = 'That did not send. Please try again, or call or text 513-549-6408.';
+  }
+  btn.disabled = false; btn.textContent = 'Send Zara my numbers';
+});
+
+drawWho(); render(); drawArea();
+</script>
+</body>
+</html>
