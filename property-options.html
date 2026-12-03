@@ -90,7 +90,7 @@ button:focus-visible,a:focus-visible{outline:3px solid #F5D9DC;outline-offset:3p
 <body>
 <header id="top"><div class="wrap">
   <div class="top">
-    <a class="brand" href="#top" style="color:inherit;text-decoration:none">REALESTATEWITHZARA</a>
+    <a class="brand" href="index.html" style="color:inherit;text-decoration:none">← REALESTATEWITHZARA HOME</a>
     <span class="pill">Cincinnati + Northern Kentucky</span>
   </div>
   <div class="license-strip" aria-label="Real estate license and brokerage disclosure">
@@ -260,7 +260,10 @@ const opt = (el, list, sel) => { el.innerHTML = list.map(v => `<option${v===sel?
 opt($('f-city'), CITY); opt($('f-sit'), SIT, "Needs Work"); opt($('area'), Object.keys(AREAS));
 $('pref').innerHTML = PREF.map((p,i) => `<label><input type="radio" name="pref" value="${p}"${i===0?' checked':''}>${p}</label>`).join('');
 $('controls').innerHTML = CTL.map(([k,l,h,mn,mx,st]) => `<div class="ctl"><div class="row"><label class="t" for="n-${k}">${l}</label><input type="number" id="n-${k}" min="${mn}" max="${mx}" step="${st}"></div><input type="range" id="r-${k}" aria-label="${l} slider" min="${mn}" max="${mx}" step="${st}"><p class="sm">${h}</p></div>`).join('');
-let picked = ["Needs Work"];
+const pageParams = new URLSearchParams(window.location.search);
+const incomingSituation = pageParams.get('situation');
+const incomingDecision = pageParams.get('decision');
+let picked = SIT.includes(incomingSituation) ? [incomingSituation] : ["Needs Work"];
 function drawWho(){
   $('who').innerHTML = SIT.map(s => `<label class="${picked.includes(s)?'on':''}"><input type="checkbox" value="${s}"${picked.includes(s)?' checked':''}>${s}</label>`).join('');
   $('picked').textContent = (picked.length ? `You picked: ${picked.join(', ')}. ` : 'Pick one or more above. ') + 'Every property and situation is different. The goal is to understand the numbers before choosing a direction.';
@@ -333,6 +336,12 @@ $('opts').addEventListener('click', e => {
   if (!field.value.trim()) field.value = `I would like to discuss this option: ${link.dataset.choice}.`;
 });
 $('f-city').value = "Cincinnati"; $('area').value = "Cincinnati";
+if (incomingSituation && SIT.includes(incomingSituation)) $('f-sit').value = incomingSituation;
+if (incomingDecision) {
+  const decisionLabels = {"as-is":"Sell as-is", "renovate":"Renovate and sell", "rent":"Keep and rent", "hold":"Hold or invest"};
+  const label = decisionLabels[incomingDecision];
+  if (label) $('f-story').value = `I would like to compare this option: ${label}.`;
+}
 
 /* ---------- lead form + Supabase ---------- */
 let supabaseClient = null;
