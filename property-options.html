@@ -162,10 +162,10 @@ button:focus-visible,a:focus-visible{outline:3px solid #F5D9DC;outline-offset:3p
         <div class="full"><label for="f-story">What is going on?</label><textarea id="f-story" name="story" rows="3" placeholder="Share as much or as little as you want."></textarea></div>
       </div>
       <label class="consent"><input type="checkbox" id="f-consent" required><span>I agree that Chizara Inoma may contact me about this property inquiry using my selected contact method. If I choose text, message and data rates may apply. Consent is not a condition of purchasing services. *</span></label>
-      <p class="sm" style="margin-top:10px">Contact details and property information are used to respond to this inquiry. Calculator figures are not sent to Meta. A request can be made to delete the lead record.</p>
       <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="display:none">
       <button class="btn" id="send" type="submit" style="width:100%;margin-top:12px">Submit property inquiry</button>
       <p class="msg" id="formmsg" role="status"></p>
+      <p class="sm" style="margin-top:10px">This site uses Meta Pixel for website measurement. <a href="privacy.html" style="color:var(--wine-d);font-weight:700">Privacy Policy</a>.</p>
     </form>
     <div class="btns">
       <a class="btn inv out" href="tel:+15135496408">Call 513-549-6408</a>
@@ -192,7 +192,6 @@ button:focus-visible,a:focus-visible{outline:3px solid #F5D9DC;outline-offset:3p
 
   <footer>
     <p><b style="color:var(--ink)">Important information:</b> This calculator is for organizing a property decision conversation. It is not an appraisal, inspection, rental analysis, tax, legal, or investment recommendation. It does not promise a price, profit, return, timeline, or outcome. Verify all figures with appropriate professionals. Actual costs and outcomes vary by property and circumstances.</p>
-    <p><b style="color:var(--ink)">Privacy:</b> This page uses the Meta Pixel to measure page visits and completed lead submissions. Meta receives standard event signals only. Your name, contact details, property address, calculator inputs, and results are not sent to Meta. Lead information is stored in the RealEstateWithZara Supabase project and used to respond to your inquiry.</p>
     <p><b style="color:var(--ink)">Real estate advertising disclosure:</b> Chizara Inoma, licensed in Ohio and Kentucky, Keller Williams Seven Hills Realty, The Chabris Group. Equal Housing Opportunity.</p>
     <p class="fine">Last updated December 2, 2026.</p>
   </footer>
@@ -213,7 +212,10 @@ const CONFIG = {
 };
 /* ================================= */
 
-if (CONFIG.PIXEL_ID) {
+// Respect Global Privacy Control: when a browser sends this opt-out signal,
+// do not load Meta Pixel or send website events from this page.
+const privacyOptOut = navigator.globalPrivacyControl === true;
+if (CONFIG.PIXEL_ID && !privacyOptOut) {
   !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
   fbq('init', CONFIG.PIXEL_ID); fbq('track', 'PageView');
 }
