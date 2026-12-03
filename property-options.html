@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>RealEstateWithZara | One House, 5 Decisions | Cincinnati + Northern Kentucky</title>
-<meta name="description" content="Run the numbers on your house: sell as-is, renovate and sell, rent, hold, or talk it through with Zara. Cincinnati and Northern Kentucky.">
+<title>Homeowner Property Decisions | Cincinnati + Northern Kentucky</title>
+<meta name="description" content="Compare selling as-is, renovating, renting, or holding a home in Cincinnati and Northern Kentucky. Explore property options and request a property-specific conversation.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
@@ -70,7 +70,13 @@ input[type=checkbox],input[type=radio]{width:20px;height:20px}
 .stats small{display:block;font-size:10px;text-transform:uppercase;color:var(--muted);font-weight:700}
 footer{margin:36px 0 60px;color:var(--muted);font-size:.92rem}
 .license-strip{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;margin-top:14px;padding:12px 14px;background:#fff;border:1px solid var(--line);border-radius:14px;font-size:13px;font-weight:700}
-.license-strip span{display:inline-block}.license-strip span:first-child,.license-strip span:nth-child(2){font-size:14px;font-weight:700}
+.license-strip span{display:inline-block}.license-strip span:first-child{font-size:14px;font-weight:700}
+.brand-links{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:16px}
+.brand-link{display:flex;align-items:center;gap:9px;min-height:52px;padding:8px 13px;border:1px solid var(--line);border-radius:14px;background:#fff;color:var(--wine-d);text-decoration:none;font-size:12px;font-weight:700;letter-spacing:.04em;line-height:1.2}
+.brand-link:hover,.site-nav a:hover{border-color:var(--wine);background:var(--soft)}
+.kw-mark{display:grid;place-items:center;width:34px;height:34px;background:#B5121B;color:#fff;font-size:15px;font-weight:700;letter-spacing:-.08em;border-radius:4px}
+.tcg-mark{display:grid;place-items:center;width:34px;height:34px;border:2px solid var(--wine-d);border-radius:50%;font-family:Georgia,serif;font-size:12px;font-weight:700;letter-spacing:-.08em}
+.brand-link small{display:block;font-size:9px;letter-spacing:.08em;color:var(--muted);font-weight:700;margin-top:3px}.kw-wordmark{font-size:20px;line-height:1;color:#B5121B;font-weight:700;letter-spacing:-.12em}.tcg-wordmark{font-family:Georgia,serif;font-size:12px;letter-spacing:.03em;font-weight:700;color:var(--wine-d)}.brand-link{transition:transform .18s ease,box-shadow .18s ease}.brand-link:hover{transform:translateY(-2px);box-shadow:0 5px 16px rgba(92,20,33,.12)}.opt{position:relative;transition:transform .18s ease,box-shadow .18s ease}.opt:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(92,20,33,.10)}.opt-cta{display:inline-flex;margin-top:14px;padding:8px 13px;border-radius:99px;border:1px solid var(--wine-d);color:var(--wine-d);font-size:13px;font-weight:700;text-decoration:none}.opt.hi .opt-cta{background:#fff;color:var(--wine-d);border-color:#fff}.opt-cta:hover{background:var(--soft)}.hi .opt-cta:hover{background:#F9EDEF}
 .site-nav{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
 .site-nav a{display:inline-flex;align-items:center;min-height:42px;padding:8px 14px;border:1px solid var(--line);border-radius:99px;color:var(--wine-d);font-size:14px;font-weight:700;text-decoration:none;background:#fff}
 .site-nav a.active{background:var(--wine-d);border-color:var(--wine-d);color:#fff}
@@ -82,45 +88,53 @@ button:focus-visible,a:focus-visible{outline:3px solid #F5D9DC;outline-offset:3p
 </style>
 </head>
 <body>
-<header><div class="wrap">
+<header id="top"><div class="wrap">
   <div class="top">
-    <div class="brand">REALESTATEWITHZARA</div>
+    <a class="brand" href="#top" style="color:inherit;text-decoration:none">REALESTATEWITHZARA</a>
     <span class="pill">Cincinnati + Northern Kentucky</span>
   </div>
-  <div class="license-strip" aria-label="Real estate brokerage disclosure">
+  <div class="license-strip" aria-label="Real estate license and brokerage disclosure">
     <span>Chizara Inoma</span>
-    <span>Keller Williams Seven Hills Realty</span>
-    <span>The Chabris Group</span>
     <span>Licensed in Ohio and Kentucky</span>
   </div>
-  <nav class="site-nav" aria-label="Main navigation">
-    <a class="active" href="property-options.html" aria-current="page">Property Decisions</a>
-    <a href="#buyer-link-note" id="buyerDoor">Listings / Buy</a>
-  </nav>
-  <h1>One house. 5 decisions. Let's run the numbers.</h1>
-  <p class="lead">Change any number. The first four decisions update right away. If you are not sure yet, that is decision five. No pressure. Just a clearer conversation about what this house could do for you.</p>
-  <div class="btns">
-    <a class="btn" href="https://www.instagram.com/realestatewithzara" target="_blank" rel="noopener">DM DECISION on Instagram</a>
-    <a class="btn" href="https://www.facebook.com/RealEstateWithZara" target="_blank" rel="noopener">DM DECISION on Facebook</a>
-    <a class="btn out" href="tel:+15135496408" target="_blank" rel="noopener">Call Zara 513-549-6408</a>
-    <a class="btn out" href="sms:+15135496408" target="_blank" rel="noopener">Text Zara</a>
+  <div class="brand-links" aria-label="Brokerage and team websites">
+    <a class="brand-link" href="https://kw7h.com/" target="_blank" rel="noopener" aria-label="Visit Keller Williams Seven Hills Realty website">
+      <span class="kw-wordmark" aria-hidden="true">kw</span><span>KELLER WILLIAMS<small>SEVEN HILLS REALTY</small></span>
+    </a>
+    <a class="brand-link" href="https://asktcg.com/" target="_blank" rel="noopener" aria-label="Visit The Chabris Group website">
+      <span class="tcg-wordmark" aria-hidden="true">TCG</span><span>THE CHABRIS GROUP<small>RELENTLESS REPRESENTATION</small></span>
+    </a>
   </div>
-  <p class="sm">Instagram @realestatewithzara. Facebook: Chizara Inoma / RealEstateWithZara.</p>
+  <nav class="site-nav" aria-label="Main navigation">
+    <a class="active" href="#top" aria-current="page">Home</a>
+    <a href="#who-section">Who this is for</a>
+    <a href="#calculator">Run the numbers</a>
+    <a href="#options">Compare options</a>
+    <a href="#lead">Get property guidance</a>
+  </nav>
+  <h1>Your property. Your options. A clearer next step.</h1>
+  <p class="lead">Selling, renovating, renting, or holding can lead to very different outcomes. Compare the numbers, understand the trade-offs, and decide what makes sense for your property and your priorities.</p>
+  <div class="btns">
+    <a class="btn" href="#calculator">Compare my options</a>
+    <a class="btn out" href="#lead">Request a property review</a>
+    <a class="btn out" href="tel:+15135496408">Call 513-549-6408</a>
+  </div>
+  <p class="sm">Local property guidance for homeowners across Greater Cincinnati and Northern Kentucky.</p>
 </div></header>
 
 <main class="wrap">
-  <section class="card">
+  <section class="card" id="who-section">
     <h2>Who this is for</h2>
     <p class="sm">Check what fits you. You can check more than one. This is for you if you inherited a home, you are downsizing, you have lived there a long time, you rent it out now, or you just want clarity.</p>
     <div class="checks" id="who"></div>
     <p class="sm" id="picked" role="status"></p>
   </section>
 
-  <section class="cols" style="margin-top:20px">
-    <div class="card" style="margin:0">
-      <div style="display:flex;justify-content:space-between;align-items:start"><div><h2>Your numbers</h2><p class="sm">Adjust the figures to match what you know. Anything you do not know can be estimated for discussion, then verified.</p></div><button class="btn out" style="min-height:44px;padding:8px 14px" id="reset" type="button">Reset example</button></div>
+  <section class="cols" id="options" style="margin-top:20px">
+    <div class="card" id="calculator" style="margin:0">
+      <div style="display:flex;justify-content:space-between;align-items:start"><div><h2>Start with your numbers</h2><p class="sm">Adjust the figures to match what is known about the property. Estimates can be refined and verified before a decision is made.</p></div><button class="btn out" style="min-height:44px;padding:8px 14px" id="reset" type="button">Reset example</button></div>
       <div id="controls"></div>
-      <p class="note">No two houses are the same. These numbers are estimates and examples only, and are a starting point. They are not a promise of price, profit, return, or outcome. Send Zara your address for a review of figures for your property.</p>
+      <p class="note">No two houses are the same. These numbers are estimates and examples only, and are a starting point. They are not a promise of price, profit, return, or outcome. Use the inquiry form below to request a property-specific review of the figures.</p>
       <p class="sm" style="margin-top:16px"><b>ARV:</b> what it could sell for after repairs. <b>Equity:</b> what is left after payoff. <b>Cash flow:</b> rent left after expenses.</p>
     </div>
 
@@ -133,11 +147,11 @@ button:focus-visible,a:focus-visible{outline:3px solid #F5D9DC;outline-offset:3p
 
   <section class="dark" style="margin-top:20px" id="option5">
     <span class="tag">Most people start here</span>
-    <h2 style="margin-top:14px;color:#fff">Option 5: I'm not sure, Zara, we need to talk</h2>
-    <p>You do not have to pick today. If you feel stuck or overwhelmed, or you need more time, this is your option. Tell Zara what is going on and she will walk through the numbers with you, with no pressure to decide.</p>
+    <h2 style="margin-top:14px;color:#fff">Not sure which option makes sense?</h2>
+    <p>There is no need to rush into a sale, renovation, or rental plan. Share what is happening with the property and get help comparing the practical next steps, without pressure to make an immediate decision.</p>
     <form id="lead" class="card" style="color:var(--ink);background:var(--paper)" novalidate>
-      <h3>Send Zara your numbers for a property conversation</h3>
-      <p class="sm">Your property details, situation, and calculator figures will be saved with your inquiry so Zara can review what you entered before following up.</p>
+      <h3>Get a property-specific conversation</h3>
+      <p class="sm">Share the property details and the options being considered. The information and calculator figures will be included with the inquiry so Chizara can review the situation before following up.</p>
       <div class="fld" style="margin-top:14px">
         <div><label for="f-name">Full name *</label><input type="text" id="f-name" name="name" autocomplete="name" required></div>
         <div><label for="f-contact">Phone or email *</label><input type="text" id="f-contact" name="contact" autocomplete="email" required></div>
@@ -148,34 +162,39 @@ button:focus-visible,a:focus-visible{outline:3px solid #F5D9DC;outline-offset:3p
         <div class="full"><label for="f-story">What is going on?</label><textarea id="f-story" name="story" rows="3" placeholder="Share as much or as little as you want."></textarea></div>
       </div>
       <label class="consent"><input type="checkbox" id="f-consent" required><span>I agree that Chizara Inoma may contact me about this property inquiry using my selected contact method. If I choose text, message and data rates may apply. Consent is not a condition of purchasing services. *</span></label>
-      <p class="sm" style="margin-top:10px">Your contact details and property information are stored securely so Zara can respond to this inquiry. Your calculator figures are not sent to Meta. You can request deletion of your lead record.</p>
+      <p class="sm" style="margin-top:10px">Contact details and property information are used to respond to this inquiry. Calculator figures are not sent to Meta. A request can be made to delete the lead record.</p>
       <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="display:none">
-      <button class="btn" id="send" type="submit" style="width:100%;margin-top:12px">Send Zara my numbers</button>
+      <button class="btn" id="send" type="submit" style="width:100%;margin-top:12px">Submit property inquiry</button>
       <p class="msg" id="formmsg" role="status"></p>
     </form>
     <div class="btns">
-      <a class="btn inv" href="https://www.instagram.com/realestatewithzara" target="_blank" rel="noopener">DM DECISION on Instagram</a>
-      <a class="btn inv" href="https://www.facebook.com/RealEstateWithZara" target="_blank" rel="noopener">DM DECISION on Facebook</a>
-      <a class="btn inv out" href="tel:+15135496408" target="_blank" rel="noopener">Call Zara 513-549-6408</a>
-      <a class="btn inv out" href="sms:+15135496408" target="_blank" rel="noopener">Text Zara</a>
+      <a class="btn inv out" href="tel:+15135496408">Call 513-549-6408</a>
+      <a class="btn inv out" href="https://www.instagram.com/realestatewithzara" target="_blank" rel="noopener">Instagram</a>
+      <a class="btn inv out" href="https://www.facebook.com/RealEstateWithZara" target="_blank" rel="noopener">Facebook</a>
     </div>
   </section>
 
-  <section class="card">
-    <p class="sm" style="font-weight:700;color:var(--wine-d)">What is happening near you?</p>
+  <section class="card" id="local-guidance">
+    <p class="eyebrow">Local property guidance</p>
+    <h2 style="margin-top:6px">A property decision is bigger than a price tag.</h2>
+    <p>Chizara Inoma works with homeowners in Greater Cincinnati and Northern Kentucky who are weighing a sale, an inherited or vacant property, a home that needs work, or a move into a smaller home. Her role is to help organize the choices, compare the numbers, and understand the next steps available for the property.</p>
     <div class="area" style="margin-top:10px">
-      <div><label for="area" style="font-weight:700">Choose an area</label><select id="area" style="margin-top:6px"></select>
-      <p class="sm" style="margin-top:10px">Choose a community to see service-area information. No unsupported neighborhood price averages are displayed.</p></div>
+      <div><label for="area" style="font-weight:700">Choose a community</label><select id="area" style="margin-top:6px"></select>
+      <p class="sm" style="margin-top:10px">Select a community to see the relevant service area. Property-specific values require current comparable sales and verified costs.</p></div>
       <div id="areabox"></div>
     </div>
+    <div class="btns" style="margin-top:18px">
+      <a class="btn" href="#lead">Talk through my property options</a>
+      <a class="btn out" href="https://asktcg.com/" target="_blank" rel="noopener">The Chabris Group</a>
+      <a class="btn out" href="https://kw7h.com/" target="_blank" rel="noopener">Keller Williams Seven Hills</a>
+    </div>
   </section>
 
-  <div id="buyer-link-note" class="fine" style="margin-top:18px">Looking for listings or buyer services? The correct KW / MLS search destination still needs to be added. This page stays focused on homeowners making a property decision.</div>
   <footer>
     <p><b style="color:var(--ink)">Important information:</b> This calculator is for organizing a property decision conversation. It is not an appraisal, inspection, rental analysis, tax, legal, or investment recommendation. It does not promise a price, profit, return, timeline, or outcome. Verify all figures with appropriate professionals. Actual costs and outcomes vary by property and circumstances.</p>
     <p><b style="color:var(--ink)">Privacy:</b> This page uses the Meta Pixel to measure page visits and completed lead submissions. Meta receives standard event signals only. Your name, contact details, property address, calculator inputs, and results are not sent to Meta. Lead information is stored in the RealEstateWithZara Supabase project and used to respond to your inquiry.</p>
     <p><b style="color:var(--ink)">Real estate advertising disclosure:</b> Chizara Inoma, licensed in Ohio and Kentucky, Keller Williams Seven Hills Realty, The Chabris Group. Equal Housing Opportunity.</p>
-    <p class="fine">Last updated December 2, 2026. Website advertising should be reviewed and approved by the supervising broker before publication.</p>
+    <p class="fine">Last updated December 2, 2026.</p>
   </footer>
 </main>
 
@@ -244,7 +263,7 @@ $('controls').innerHTML = CTL.map(([k,l,h,mn,mx,st]) => `<div class="ctl"><div c
 let picked = ["Needs Work"];
 function drawWho(){
   $('who').innerHTML = SIT.map(s => `<label class="${picked.includes(s)?'on':''}"><input type="checkbox" value="${s}"${picked.includes(s)?' checked':''}>${s}</label>`).join('');
-  $('picked').textContent = (picked.length ? `You picked: ${picked.join(', ')}. ` : 'Pick one or more above. ') + 'No matter where you start, you deserve clear numbers and time to talk it through with people you trust.';
+  $('picked').textContent = (picked.length ? `You picked: ${picked.join(', ')}. ` : 'Pick one or more above. ') + 'Every property and situation is different. The goal is to understand the numbers before choosing a direction.';
 }
 $('who').addEventListener('change', e => {
   const v = e.target.value;
@@ -276,37 +295,43 @@ function render(skip){
   M = calc();
   $('opts').innerHTML = `
   <article class="opt"><span class="tag">LOW EFFORT</span><h3 style="margin-top:12px">1. Sell as-is</h3><p class="big">${usd(M.asIsNet)}</p><p class="sm">net cash</p>
-   <div class="ln"><span>Sale price</span><b>${usd(S.asIs)}</b></div><div class="ln"><span>Payoff</span><b>Minus ${usd(S.payoff)}</b></div><div class="ln"><span>Selling costs</span><b>Minus ${usd(M.sellCost)}</b></div><hr><span class="sm">One-time sale estimate. Timing depends on the property, market, buyer, and closing process.</span></article>
+   <div class="ln"><span>Sale price</span><b>${usd(S.asIs)}</b></div><div class="ln"><span>Payoff</span><b>Minus ${usd(S.payoff)}</b></div><div class="ln"><span>Selling costs</span><b>Minus ${usd(M.sellCost)}</b></div><hr><span class="sm">One-time sale estimate. Timing depends on the property, market, buyer, and closing process.</span><a class="opt-cta" href="#lead" data-choice="Sell as-is">Discuss this option</a></article>
   <article class="opt hi"><span class="tag">MORE WORK + MORE VARIABLES</span><h3 style="margin-top:12px;color:#fff">2. Renovate and sell</h3><p class="big">${usd(M.renoNet)}</p><p style="margin:0">net cash</p>
    <div class="ln"><span>Extra vs. as-is</span><b>${usd(M.extra)}</b></div><div class="ln"><span>ROI on rehab</span><b>${M.roi.toFixed(1)}%</b></div><div class="ln"><span>Rehab cost</span><b>Minus ${usd(S.rehab)}</b></div><hr>
-   <p style="margin:0;font-size:.9rem">This option involves more work, upfront cost, and uncertainty. Actual outcomes vary.</p></article>
+   <p style="margin:0;font-size:.9rem">This option involves more work, upfront cost, and uncertainty. Actual outcomes vary.</p><a class="opt-cta" href="#lead" data-choice="Renovate and sell">Discuss this option</a></article>
   <article class="opt"><span class="tag">MEDIUM EFFORT</span><h3 style="margin-top:12px">3. Keep and rent</h3><p class="big">${usd(M.rentM)} <span class="sm">/ mo</span></p><p class="sm">cash flow. ${usd(M.rentY)} / year</p>
-   <p style="font-size:.92rem;margin:8px 0">5-year cash flow plus today's equity: <b>${usd(M.rentFive)}</b></p><hr><span class="sm">Rent ${usd(S.rent)} minus expenses ${usd(S.exp)}</span></article>
+   <p style="font-size:.92rem;margin:8px 0">5-year cash flow plus today's equity: <b>${usd(M.rentFive)}</b></p><hr><span class="sm">Rent ${usd(S.rent)} minus expenses ${usd(S.exp)}</span><a class="opt-cta" href="#lead" data-choice="Keep and rent">Discuss this option</a></article>
   <article class="opt"><span class="tag">UNCERTAIN</span><h3 style="margin-top:12px">4. Hold / invest</h3><p class="big">${usd(M.holdEq)}</p><p class="sm">equity in 5 years</p>
-   <p style="font-size:.92rem;margin:8px 0">Future value using your ${S.growth}% / yr assumption: <b>${usd(M.future)}</b></p><hr><span class="sm">Vacant carrying cost: ${usd(S.carry)}/mo while you wait.</span></article>`;
+   <p style="font-size:.92rem;margin:8px 0">Future value using your ${S.growth}% / yr assumption: <b>${usd(M.future)}</b></p><hr><span class="sm">Vacant carrying cost: ${usd(S.carry)}/mo while you wait.</span><a class="opt-cta" href="#lead" data-choice="Hold or invest">Discuss this option</a></article>`;
   const head = M.extra>15000 ? ["In this estimate, renovation is ahead.",`In this estimate, renovate and sell is ahead by ${usd(M.extra)}. The estimated ${M.roi.toFixed(1)}% return on rehab reflects the numbers entered, not a promised outcome.`]
     : M.extra>0 ? ["In this estimate, renovation edges ahead, barely.",`Renovate and sell is ahead by only ${usd(M.extra)}. Ask whether the timeline, risk, and hassle are worth that estimated margin.`]
     : ["In this estimate, selling as-is is ahead.",`Renovate and sell trails as-is by ${usd(Math.abs(M.extra))}. The rehab cost and higher selling costs offset the higher estimated sale price.`];
   const rentTxt = M.rentM>300 ? `In this estimate, renting cash flows. ${usd(M.rentM)}/mo is an estimated cushion for surprises.`
     : M.rentM>=0 ? `In this estimate, renting is close to break-even at ${usd(M.rentM)}/mo. One vacancy or repair could erase the margin.`
     : `In this estimate, renting does not cash flow. It would cost about ${usd(Math.abs(M.rentM))}/mo before surprises.`;
-  $('means').innerHTML = `<p class="sm" style="color:#fff;font-weight:700">What this means</p><h3>${head[0]}</h3><p>${head[1]}</p><hr style="border-color:#fff"><p><b>On renting:</b> ${rentTxt}</p><p>Holding changes by ${usd(M.holdGain)} in modeled equity over five years using your ${S.growth}% annual value-change assumption. This does not model mortgage principal paydown, future repairs, taxes, or changes in carrying costs.</p><hr style="border-color:#fff"><p><b>If you are not sure, pick Option 5.</b> You do not have to decide alone.</p>`;
+  $('means').innerHTML = `<p class="sm" style="color:#fff;font-weight:700">What this means</p><h3>${head[0]}</h3><p>${head[1]}</p><hr style="border-color:#fff"><p><b>On renting:</b> ${rentTxt}</p><p>Holding changes by ${usd(M.holdGain)} in modeled equity over five years using your ${S.growth}% annual value-change assumption. This does not model mortgage principal paydown, future repairs, taxes, or changes in carrying costs.</p><hr style="border-color:#fff"><p><b>If the next step is unclear, use the inquiry form below.</b> A property-specific conversation can help clarify the choices.</p>`;
   const bars = [["Sell as-is: estimated net cash",M.asIsNet,"One-time sale estimate"],["Renovate and sell: estimated net cash",M.renoNet,"One-time sale estimate after rehab"],["Keep and rent: annual cash flow",M.rentY,"Recurring, before equity"],["Hold: equity in 5 years",M.holdEq,"Estimate, not a promise"]];
   const mx = Math.max(...bars.map(b => Math.max(b[1],1)));
   $('compare').innerHTML = `<h3>Compare the first 4 decisions</h3><p class="sm">These are different measures, not equal-time comparisons. Review the label and assumptions before drawing a conclusion.</p>` +
     bars.map(b => `<div style="margin-top:14px"><div class="ln"><b>${b[0]}</b><b>${usd(b[1])}</b></div><div class="bar"><i style="width:${Math.max(2,Math.round(Math.max(b[1],0)/mx*100))}%"></i></div><span class="sm">${b[2]}</span></div>`).join('') +
-    `<p class="note">Not sure yet? That is option 5. You are not behind. Most people start there.</p>`;
+    `<p class="note">Not sure yet? A property-specific conversation can help clarify the next step.</p>`;
 }
 function drawArea(){
   const n = $('area').value, state = AREAS[n];
   const ky = state === "Northern Kentucky";
   $('areabox').innerHTML = `<h3>${n} <span class="sm">${state}</span></h3>
     <p>${ky
-      ? "For a Northern Kentucky property, Zara can help you organize the numbers and discuss your available property options as a Kentucky-licensed real estate professional."
+      ? "For a Northern Kentucky property, The calculator can help Northern Kentucky homeowners organize the numbers and compare available property options."
       : "Cincinnati-area homeowners can use this calculator to organize the numbers and compare possible next steps."}</p>
     <p class="sm">This page does not display live MLS data or claim a current market value. Property-specific figures need to be checked against current comparable sales, condition, and costs.</p>`;
 }
 $('area').addEventListener('change', drawArea);
+$('opts').addEventListener('click', e => {
+  const link = e.target.closest('[data-choice]');
+  if (!link) return;
+  const field = $('f-story');
+  if (!field.value.trim()) field.value = `I would like to discuss this option: ${link.dataset.choice}.`;
+});
 $('f-city').value = "Cincinnati"; $('area').value = "Cincinnati";
 
 /* ---------- lead form + Supabase ---------- */
@@ -341,7 +366,7 @@ $('lead').addEventListener('submit', async e => {
   if (!address) { msg.textContent = 'Add the property address.'; $('f-address').focus(); return; }
   if (!city) { msg.textContent = 'Choose the property city.'; $('f-city').focus(); return; }
   if (!situation) { msg.textContent = 'Choose the situation that best fits.'; $('f-sit').focus(); return; }
-  if (!consent) { msg.textContent = 'Please confirm that Zara may contact you about this inquiry.'; $('f-consent').focus(); return; }
+  if (!consent) { msg.textContent = 'Please confirm that Chizara may contact you about this inquiry.'; $('f-consent').focus(); return; }
   if (honeypot) return;
 
   if (!supabaseClient) {
@@ -394,7 +419,7 @@ $('lead').addEventListener('submit', async e => {
     if (!response.ok || !data || data.success !== true) {
       throw new Error(data?.error || 'The lead service did not confirm receipt.');
     }
-    msg.textContent = 'Your inquiry has been received. Zara will follow up using your selected contact method.';
+    msg.textContent = 'Your inquiry has been received. Chizara will follow up using the selected contact method.';
     if (window.fbq) fbq('track', 'Lead');
     $('lead').reset();
     $('f-city').value = city;
@@ -402,10 +427,10 @@ $('lead').addEventListener('submit', async e => {
     document.querySelector('input[name=pref][value="Text"]').checked = true;
   } catch (err) {
     console.error('Lead submission error:', err);
-    msg.textContent = 'We could not send that just now. Please try again, or call or text 513-549-6408.';
+    msg.textContent = 'This inquiry could not be submitted just now. Please try again, or call 513-549-6408.';
   } finally {
     btn.disabled = false;
-    btn.textContent = 'Send Zara my numbers';
+    btn.textContent = 'Submit property inquiry';
   }
 });
 
